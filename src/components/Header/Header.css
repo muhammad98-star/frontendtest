@@ -1,0 +1,364 @@
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 2rem;
+  background: #ffffff;
+  /* border-bottom: 1px solid #e5e7eb; */
+  min-height: 70px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  /* box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); */
+  gap: 2rem;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  flex: 1;
+  min-width: 0;
+}
+
+.header-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-link {
+  background: none;
+  border: none;
+  padding: 0.5rem 0rem;
+  margin: 0 0.7rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #737A91;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.2s;
+  border-radius: 6px;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.nav-link:hover,.nav-link:visited,.nav-link:focus {
+  color: #111827;
+  text-decoration: none;
+  outline: none;
+  /* background: #f9fafb; */
+}
+
+.nav-link.active {
+  color: #0154AA;
+  background: transparent;
+  font-weight: 600;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #f3f4f6;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  min-width: 250px;
+  transition: all 0.2s;
+  gap: 0.5rem;
+}
+
+.search-bar:focus-within {
+  background: #ffffff;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.search-bar svg {
+  flex-shrink: 0;
+}
+
+.search-bar input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 0.875rem;
+  color: #111827;
+  font-weight: 400;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.search-bar input::placeholder {
+  color: #9ca3af;
+}
+
+.resume-builder-btn {
+  background: #0154AA;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.resume-builder-btn:hover {
+  background: #2563eb;
+  /* transform: translateY(-1px); */
+  /* box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.3); */
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+}
+
+.profile-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.mobile-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #737A91;
+  transition: all 0.2s;
+}
+
+.mobile-menu-toggle:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+/* Mobile Menu Overlay */
+.mobile-menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-overlay {
+    display: block;
+  }
+}
+
+/* Mobile Menu Sidebar */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 320px;
+  height: 100vh;
+  background: #ffffff;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.mobile-menu.open {
+  transform: translateX(0);
+}
+
+.mobile-menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.mobile-menu-logo {
+  display: flex;
+  align-items: center;
+}
+
+.mobile-menu-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #6b7280;
+  transition: all 0.2s;
+}
+
+.mobile-menu-close:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.mobile-menu-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+}
+
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  cursor: pointer;
+  color: #6b7280;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: left;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  transition: all 0.2s;
+  border-left: 3px solid transparent;
+}
+
+.mobile-nav-link:hover {
+  background: #f9fafb;
+  color: #111827;
+}
+
+.mobile-nav-link.active {
+  background: #eff6ff;
+  color: #3b82f6;
+  border-left-color: #3b82f6;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .dashboard-header {
+    padding: 0.75rem 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .header-nav {
+    gap: 0.25rem;
+  }
+
+  .nav-link {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8125rem;
+  }
+
+  .search-bar {
+    min-width: 150px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .mobile-nav-link {
+    padding: 0.5rem 1rem;
+    font-size: 14px;
+  }
+  .mobile-menu-header {
+    padding: 15px 15px;
+}
+  .dashboard-header {
+    padding: 0.75rem 1rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .header-left {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .header-nav {
+    display: none;
+  }
+
+  .search-bar {
+    display: none;
+  }
+
+  .resume-builder-btn {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: flex;
+  }
+
+  .user-profile {
+    order: -1;
+  }
+
+  .mobile-menu-overlay {
+    display: block;
+  }
+
+  .mobile-menu {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-header {
+    padding: 0.625rem 0.75rem;
+  }
+
+  .logo {
+    width: 32px;
+    height: 32px;
+  }
+
+  .profile-avatar {
+    width: 36px;
+    height: 36px;
+  }
+}
+

@@ -1,0 +1,36 @@
+.dashboard {
+  min-height: 100vh;
+  background: #F4F4F4;
+}
+
+.dashboard-layout {
+  display: flex;
+  gap: 0;
+  align-items: flex-start;
+  min-height: calc(100vh - 70px);
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 2rem 2rem 2rem 1rem ;
+  min-height: calc(100vh - 70px);
+  overflow-x: hidden;
+}
+
+
+@media (max-width: 1024px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+  
+  .dashboard-main {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-main {
+    padding: 1rem;
+  }
+}
+

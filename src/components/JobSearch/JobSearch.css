@@ -1,0 +1,301 @@
+.job-search-container {
+  padding: 1rem 0 0 0;
+  max-width: 100%;
+}
+
+.job-search-header {
+  margin-bottom: 1.2rem;
+}
+
+.job-search-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333333;
+  margin: 0 0 0 0;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.job-search-title .highlight {
+  color: #0154AA;
+}
+
+.job-search-subtitle {
+  font-size: 16px;
+  color: #585D6E;
+  margin: 0;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.job-search-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  /* box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1); */
+  margin-bottom: 1.5rem;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #333333;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  padding: 0.75rem 1rem;
+  background: transparent;
+}
+
+.search-input::placeholder {
+  color: #585D6E;
+}
+
+.select-wrapper {
+  position: relative;
+  min-width: 150px;
+  border-left: 1px solid #E9ECEF;
+}
+.select-wrapper.mini {
+  min-width: 120px;
+}
+.search-select {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: #333333;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  padding: 0.75rem 2rem 0.75rem 1rem;
+  background: transparent;
+  appearance: none;
+  cursor: pointer;
+}
+
+.search-select option {
+  color: #333333;
+}
+
+.select-chevron {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.search-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #0154AA;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.search-button:hover {
+  background: #014080;
+}
+
+.search-button svg {
+  flex-shrink: 0;
+}
+
+.similar-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.similar-label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #737A91;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.similar-tags {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.similar-tag {
+  padding: 0.5rem 1rem;
+  border: 1px solid #737A91;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #737A91;
+  background: transparent;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.similar-tag:hover {
+  border-color: #0154AA;
+  color: #0154AA;
+}
+
+.divider-line {
+  height: 1px;
+  background: #E9ECEF;
+  margin: 1.5rem 0;
+}
+
+.featured-jobs-section {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-top: 1.5rem;
+  gap: 20px;
+}
+
+.featured-jobs-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: #333333;
+  margin: 0;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.featured-jobs-link {
+  font-size: 16px;
+  font-weight: 500;
+  color: #0154AA;
+  text-decoration: none;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  transition: color 0.2s;
+  padding-bottom: 0;
+  border-bottom: 1px solid #0154AA;
+}
+
+.featured-jobs-link:hover {
+  color: #014080;
+}
+
+.job-cards-container {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.job-cards-container.recommended-jobs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+  overflow-x: visible;
+  margin-top: 1rem;
+}
+
+.job-cards-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.job-cards-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.job-cards-container::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 10px;
+}
+
+.job-cards-container::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+@media (max-width: 1024px) {
+  .job-cards-container {
+    flex-wrap: wrap;
+  }
+
+  .job-cards-container.recommended-jobs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .job-cards-container {
+    flex-direction: column;
+  }
+
+  .job-cards-container.recommended-jobs {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+  .job-search-bar {
+    flex-wrap: wrap;
+  }
+
+  .search-input {
+    min-width: 100%;
+  }
+
+  .select-wrapper {
+    flex: 1;
+    min-width: 140px;
+  }
+
+  .search-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .job-search-container {
+    padding: 0rem;
+  }
+
+  .job-search-title {
+    font-size: 1.2rem;
+    
+    font-weight: 600;
+  }
+  .job-search-subtitle {
+    font-size: 14px;
+  }
+  .featured-jobs-title {
+    font-size: 16px;
+  }
+  .featured-jobs-link {
+    font-size: 13px;
+  }
+  .job-title {
+    font-size: 14px;
+  }
+  .job-team {
+    font-size: 13px;
+  }
+  .info-text {
+    font-size: 13px;
+  }
+  .job-search-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .apply-button {
+    padding: 0.5rem 0.5rem;
+  }
+
+  .select-wrapper {
+    width: 100%;
+  }
+}
+

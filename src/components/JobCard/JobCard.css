@@ -1,0 +1,154 @@
+.job-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 215px;
+  flex: 1;
+  border: 1px solid #E1E1E1;
+  /* box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1); */
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.job-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.job-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.company-logo {
+  flex-shrink: 0;
+}
+
+.logo-placeholder {
+  width: 40px;
+  height: 40px;
+  background: #FAFAFA;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-text {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.job-title-section {
+  flex: 1;
+}
+
+.job-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333333;
+  margin: 0 0 0 0;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.job-team {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333333;
+  margin: 0;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.job-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.info-icon {
+  flex-shrink: 0;
+}
+
+.info-text {
+  font-size: 14px;
+  font-weight: 500;
+  color: #585D6E;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.applicants-link {
+  color: #0154AA;
+  cursor: pointer;
+}
+
+.applicants-link:hover {
+  text-decoration: underline;
+}
+
+.job-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: auto;
+}
+
+.apply-button {
+  flex: 1;
+  background: #0154AA;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  transition: background 0.2s;
+}
+
+.apply-button:hover {
+  background: #014080;
+}
+
+.save-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  background: transparent;
+  border: 0px;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.save-button:hover {
+  background: transparent;
+  border: 0px;
+}
+
+.save-button svg {
+  color: #737A91;
+}
+
+.save-button:hover svg {
+  color: #0154AA;
+}
+
+@media (max-width: 768px) {
+  .job-card {
+    min-width: 100%;
+  }
+}
+

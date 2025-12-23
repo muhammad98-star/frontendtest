@@ -1,0 +1,223 @@
+.profile-sidebar {
+  width: 360px;
+  padding: 2rem 1rem 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  /* background: #f9fafb; */
+  min-height: calc(100vh - 70px);
+  align-self: flex-start;
+}
+
+.profile-card {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  /* box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1); */
+}
+
+.profile-card-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.profile-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.profile-card-content {
+  position: relative;
+  padding: 4rem 1.5rem 1.5rem;
+  text-align: center;
+  z-index: 1;
+}
+
+.profile-picture-wrapper {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 0.2rem;
+}
+
+.profile-picture {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.profile-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333333;
+  margin: 0 0 0 0;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.profile-titles {
+  font-size: 16px;
+  color: #333333;
+  font-weight: 500;
+  margin: 0 0 0.5rem 0;
+  line-height: 1.5;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.profile-location {
+  font-size: 16px;
+  font-weight: 500;
+  color: #585D6E;
+  margin: 0;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Statistics Card */
+.statistics-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 0.5rem 1.5rem;
+  /* box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1); */
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #E9ECEF;
+}
+
+.stat-item:last-child {
+  border-bottom: none;
+}
+
+.stat-label {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333333;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.stat-value {
+  font-size: 18px;
+  font-weight: 500;
+  color: #0154AA;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Calendar Card */
+.calendar-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 0.8rem 1.5rem;
+  /* box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1); */
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+.calendar-header-left {
+  flex: 1;
+}
+
+.calendar-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333333;
+  margin: 0 0 0 0;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.calendar-subtitle {
+  font-size: 16px;
+  font-weight: 500;
+  color: #737A91;
+  margin: 0;
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.calendar-chevron {
+  color: #333333;
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+.calendar-chevron.open {
+  transform: rotate(180deg);
+}
+
+.calendar-content {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f3f4f6;
+}
+
+@media (max-width: 1024px) {
+  .profile-sidebar {
+    width: 100%;
+    position: relative;
+    top: 0;
+    height: auto;
+    min-height: initial;
+    padding: 2rem 1.5rem 0rem 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-sidebar {
+    padding: 1rem;
+    gap: 1rem;
+    min-height: initial;
+  }
+  
+  .profile-card-content {
+    padding: 3rem 1rem 1rem;
+  }
+  
+  .profile-picture {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .profile-name {
+    font-size: 1.25rem;
+  }
+  .profile-titles {
+    font-size: 12px;
+  }
+  .stat-label {
+    font-size: 14px;
+  }
+  .stat-value {
+    font-size: 14px;
+  }
+  .calendar-title {
+    font-size: 16px;
+  }
+  .calendar-subtitle {
+    font-size: 14px;
+  }
+}
+
